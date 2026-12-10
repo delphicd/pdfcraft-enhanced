@@ -28,7 +28,7 @@
 > 1. **No console window on launch** (Windows) — double-clicking the app no longer opens a black console; the command-line `pdfcraft-cli` is unaffected.
 > 2. **Update check off by default** — a fresh configuration makes no network request at start; turn it on in Preferences ▸ General.
 > 3. **Set as the default PDF app in one click** — jumps straight to the system "Default apps" settings page.
-> 4. **Full-screen display-area framing** — frame an area by dragging, by automatic text-layer detection, or by pixel projection on scanned pages; the page keys still turn pages while an area is framed.
+> 4. **Full-screen display-area framing** — frame an area by dragging, by automatic text-layer detection, or by pixel projection on scanned pages; the frame border is dropped so the page shows larger, and the page keys still turn pages while an area is framed.
 > 5. **Interface fonts and pixel sizes** — pick any installed system font (read at runtime, never embedded or redistributed), gothic/serif/kai styles, and 11 pixel sizes.
 > 6. **Reading colours (eye comfort)** — new eye-comfort and parchment presets, plus custom background/text colours with recommended swatches, a colour picker, a contrast readout and a saved-swatch bar.
 > 7. **Background behind the pages** — the canvas background can follow the theme, be a solid colour, or be a picture (optionally tiled).
