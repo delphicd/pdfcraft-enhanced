@@ -1,12 +1,44 @@
 > ### 本仓库说明（中文）
 >
 > 这是上游 [storytold/pdfcraft](https://github.com/storytold/pdfcraft) `v0.23.2` 的**增强快照**，不是上游官方仓库。
-> 在上游基线上叠加了 8 项本地增强（全屏框选、界面字体、护眼配色、页面底色图片、检查更新开关等），
-> 完整清单、落点、构建与校验方法见 **[docs/local-enhancements.md](docs/local-enhancements.md)**。
+> 在上游基线上叠加了 8 项本地增强：
+>
+> 1. **启动不带控制台窗口**（Windows）—— 双击启动不再弹黑框；命令行版 `pdfcraft-cli` 不受影响。
+> 2. **检查更新默认关闭** —— 全新配置启动时零联网；需要时在首选项 ▸ 常规里打开。
+> 3. **一键设为默认 PDF 应用** —— 菜单里直接跳到系统“默认应用”设置页。
+> 4. **全屏显示区域框选** —— 手动拖框、按文字层自动识别、扫描页像素投影三种取框；框选状态下按键仍能翻页。
+> 5. **界面字体与像素字号** —— 可选本机已装字体（运行时读取，不内嵌、不随包分发），黑体/宋体/楷体风格，11 档像素字号。
+> 6. **阅读配色（护眼）** —— 新增护眼与羊皮纸两套预设，外加自定义底色/文字色：推荐底色、取色器、对比度提示、常用颜色栏（跨重启保存）。
+> 7. **页面后方背景** —— 画布背景可以跟随主题、纯色，或一张图片（可平铺）。
+> 8. **页面底色图片** —— 护眼底色可以是一张图（渲染层抠色合成）。只影响显示：保存、打印、导出、OCR 拿到的仍是文档自己的页面。
+>
+> 完整清单、落点文件、构建与校验方法见 **[docs/local-enhancements.md](docs/local-enhancements.md)**。
 >
 > - 预编译的 Windows 程序（`pdfcraft.exe` / `pdfcraft-cli.exe`）在 **[Releases](../../releases)**，附 SHA-256。
 > - 许可与上游一致（MIT OR Apache-2.0），`LICENSE-*`、`NOTICE`、`ATTRIBUTION.*` 原样保留。
 > - 上游 CI 配置（`.github/`、Sonar、CodeRabbit）已从本快照移除，本仓库不跑上游流水线。
+>
+> ---
+>
+> ### About this repository (English)
+>
+> This is an **enhanced snapshot** of upstream [storytold/pdfcraft](https://github.com/storytold/pdfcraft) `v0.23.2` — it is not the official upstream repository.
+> Eight local enhancements are layered on top of the upstream baseline:
+>
+> 1. **No console window on launch** (Windows) — double-clicking the app no longer opens a black console; the command-line `pdfcraft-cli` is unaffected.
+> 2. **Update check off by default** — a fresh configuration makes no network request at start; turn it on in Preferences ▸ General.
+> 3. **Set as the default PDF app in one click** — jumps straight to the system "Default apps" settings page.
+> 4. **Full-screen display-area framing** — frame an area by dragging, by automatic text-layer detection, or by pixel projection on scanned pages; the page keys still turn pages while an area is framed.
+> 5. **Interface fonts and pixel sizes** — pick any installed system font (read at runtime, never embedded or redistributed), gothic/serif/kai styles, and 11 pixel sizes.
+> 6. **Reading colours (eye comfort)** — new eye-comfort and parchment presets, plus custom background/text colours with recommended swatches, a colour picker, a contrast readout and a saved-swatch bar.
+> 7. **Background behind the pages** — the canvas background can follow the theme, be a solid colour, or be a picture (optionally tiled).
+> 8. **A picture as the page colour** — the reading paper colour can be an image (keyed compositing in the renderer). Display only: saving, printing, exporting and OCR still get the document's own pages.
+>
+> The full list, file locations, build and verification notes are in **[docs/local-enhancements.md](docs/local-enhancements.md)** (Chinese).
+>
+> - Prebuilt Windows binaries (`pdfcraft.exe` / `pdfcraft-cli.exe`) are on the **[Releases](../../releases)** page, with SHA-256 checksums.
+> - The licence is the same as upstream (MIT OR Apache-2.0); `LICENSE-*`, `NOTICE` and `ATTRIBUTION.*` are kept unchanged.
+> - Upstream CI configuration (`.github/`, Sonar, CodeRabbit) is removed from this snapshot; no upstream pipelines run here.
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
